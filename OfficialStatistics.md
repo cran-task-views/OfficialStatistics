@@ -194,6 +194,11 @@ while ensuring design consistency by incorporating design weights into the const
     method.
 - `r pkg("extremevalues")` is designed to detect
     univariate outliers based on modeling the bulk distribution.
+- `r pkg("datagrade")` scores a data set on the five inherent
+    characteristics of the ISO/IEC 25012 data quality model (accuracy,
+    completeness, consistency, credibility and currentness) as ISO/IEC 25024
+    style ratios. Six properties need no metadata; the rest use declared
+    expectations such as ranges, patterns and reference data.
 
 
 ### 4.3 Imputation
