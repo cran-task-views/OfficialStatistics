@@ -390,6 +390,12 @@ amount of information loss.
 - `r pkg("WDI")` provides access to the API for the World Development Indicators gathered by the World Bank.
 - `r pkg("wbstats")` and `r pkg("worldbank")` provides search of and access to data published through the World Bank API.
 - `r pkg("refugees")` contains data from the [Refugee Population Statistics Database](https://www.unhcr.org/refugee-statistics/) published by the UN Refugee Agency (UNHCR).
+- `r pkg("readimf")` provides access to the International Monetary Fund data
+    portal, including the World Economic Outlook, through its SDMX 3.0 API.
+- `r pkg("readecb")` provides access to statistics published by the European
+    Central Bank through the ECB Data Portal API.
+- `r pkg("comtrade")` provides access to the United Nations Comtrade database of
+    international merchandise and services trade statistics.
 
 ## Access to data from national organizations
 
@@ -429,6 +435,14 @@ amount of information loss.
     Statistics Office (CSO) of Ireland.
 - `r pkg("healthbR")` provides access to Brazilian public health data from multiple sources.
 - `r pkg("educabR")` provides access to Brazilian education data from INEP (Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira).
+- `r pkg("ons")` provides access to time series published by the UK Office for
+    National Statistics.
+- `r pkg("hmrc")` downloads and tidies statistics published by HM Revenue and
+    Customs, the UK tax authority, such as tax receipts and tax gap estimates.
+- `r pkg("boe")` provides access to the Bank of England's Interactive Statistical
+    Database.
+- `r pkg("ato")` provides access to the Taxation Statistics published by the
+    Australian Taxation Office through the data.gov.au API.
 
 # <a id="specific"></a>Third Part: Related Methods
 
@@ -521,6 +535,10 @@ amount of information loss.
     collection of elemental indexes according to a hierarchical structure.
     Includes methods to flexibly build indexes from multiple sources of data,
     chain indexes over time, and construct product contributions. 
+- `r pkg("inequality")` computes inequality and poverty indicators (Gini with
+    bootstrap or asymptotic confidence intervals, Theil, Atkinson, Palma,
+    Foster-Greer-Thorbecke, Sen) with optional sampling weights, and decomposes
+    inequality by population subgroup.
 
 
 # <a id="misc"></a>Miscellaneous
